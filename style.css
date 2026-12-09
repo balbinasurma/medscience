@@ -1128,6 +1128,17 @@ svg path {
     font-weight: 300;
     font-size: 25px;
 }
+
+
+ .snowflake {
+    position: fixed;
+    top: -10px;
+    color: white;
+    pointer-events: none;
+    user-select: none;
+    z-index: 999999;
+    animation: snowfall linear infinite;
+  }
     .korkizbiologii
     {
         background:black;
