@@ -64,7 +64,7 @@ font-family: 'Poppins', sans-serif;
     top: 0;
     left: 0;
     width: 100%;
-    padding: 70px 100px;
+    padding: 70px 60px;
     display: flex;
     justify-content: space-between;
     
@@ -179,7 +179,7 @@ font-family: 'Poppins', sans-serif;
 	text-align: center;
 	text-decoration: none;
 	display: inline-block;
-	font-size: 20px;
+	font-size: 23px;
 	margin-top: 8px;
     margin-bottom: 8px;
     border-color:#3475ca ;
@@ -245,7 +245,7 @@ svg path {
 .text5
 {
     color: #fff;
-    font-size: 20px;
+    font-size: 25px;
     font-weight: 500;
     letter-spacing: 1px; 
     text-align: center;
@@ -256,7 +256,7 @@ svg path {
     font-size: 20px;
     font-weight: 300;
     letter-spacing: 1.2px;
-    padding: 40px;
+   
 }
 
 .text1
@@ -892,7 +892,7 @@ svg path {
     padding-bottom: 0px;
     text-align: center;
     padding-top: 50px;
-    font-size: 22px;
+    font-size: 20px;
 }
 
 .korkizbiologii
@@ -1065,7 +1065,7 @@ svg path {
 #displayText
 {
     color: #fff;
-    font-size: 18px;
+    font-size: 20px;
 }
 .zapisy
 {
@@ -1080,7 +1080,9 @@ svg path {
     height: 100%;            
     color: white;
     font-weight: 700;
-    padding: auto;
+    padding: 10px;
+    padding-top: 50px;
+    padding-bottom: 50px;
     font-size: 30px;
     
     
@@ -1144,11 +1146,23 @@ svg path {
         height: 100vh; /* Wypełnia cały ekran na wysokość */
         padding-bottom: 0; /* Usuwa padding dla pełnej wysokości ekranu */
     }
-    
+    #myButton
+{
+    background-color: #12222d;
+	color: white;
+	padding: 10px 25px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 38px;
+	margin-top: 8px;
+    margin-bottom: 8px;
+    border-color:#3475ca ;
+}
 .text5
 {
     color: #fff;
-    font-size: 20px;
+    font-size: 28px;
     font-weight: 500;
     letter-spacing: 1px; 
 }
@@ -1175,6 +1189,14 @@ font-size: 40px;
     font-weight: 300;
     letter-spacing: 1.2px;
 }
+#displayText
+{
+    color: #fff;
+    font-size: 30px;
+}
+
+
+
     .heading
     {
         font-weight: 600;

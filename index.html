@@ -53,7 +53,7 @@
 <br><br>
     
     <a href="platforma.html">
-    <button style="background: linear-gradient(135deg, #70c1ff, #a0dcff); color: white; border: none; padding: 15px 24px; min-width: 300px;border-radius: 40px; font-size: 20px; font-weight: bold; cursor: pointer;">PRZEJDŹ DO PLATFORMY</button>
+    <button style="background: linear-gradient(135deg, #70c1ff, #a0dcff); color: white; border: none; padding: 15px 24px; min-width: 300px;border-radius: 40px; font-size: 26px; font-weight: bold; cursor: pointer;">PRZEJDŹ DO PLATFORMY</button>
 </a>
 
 
@@ -61,6 +61,537 @@
             </div>
            
     </div>
+
+
+
+
+
+
+
+<script>
+  const snowContainer = document.createElement("div");
+  document.body.appendChild(snowContainer);
+
+  function createSnowflake() {
+    const snowflake = document.createElement("div");
+    snowflake.className = "snowflake";
+    snowflake.innerHTML = "❄";
+
+    snowflake.style.left = Math.random() * 100 + "vw";
+    snowflake.style.fontSize = (Math.random() * 20 + 20) + "px";
+    snowflake.style.opacity = Math.random();
+    snowflake.style.animationDuration = (Math.random() * 5 + 5) + "s";
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+      snowflake.remove();
+    }, 10000);
+  }
+
+  setInterval(createSnowflake, 150);
+</script>
+
+<div id="bio-matura-event">
+  <style>
+    #bio-matura-event {
+      --navy: #1e88e5;
+      --green: #1e88e5;
+      --cream: #f5f7f0;
+      --text: #18343a;
+      font-family: Inter, Arial, sans-serif;
+      color: var(--text);
+      width: 100%;
+      overflow: hidden;
+      background: var(--cream);
+      
+    }
+
+    #bio-matura-event * {
+      box-sizing: border-box;
+    }
+
+    #bio-matura-event .hero {
+      position: relative;
+      padding: 75px 7%;
+      background: #12222d;
+      color: white;
+      overflow: hidden;
+    }
+
+    #bio-matura-event .hero:after {
+      content: "";
+      position: absolute;
+      width: 430px;
+      height: 430px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #b8ef7330, transparent 70%);
+      right: -100px;
+      top: -130px;
+      pointer-events: none;
+    }
+
+    #bio-matura-event .content {
+      position: relative;
+      z-index: 1;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    #bio-matura-event .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 15px;
+      border: 1px solid #ffffff35;
+      border-radius: 30px;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    #bio-matura-event h1 {
+      max-width: 780px;
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 1.04;
+      letter-spacing: -3px;
+      margin: 30px 0 22px;
+      color: white;
+    }
+
+    #bio-matura-event h1 span {
+      color: var(--green);
+    }
+
+    #bio-matura-event .intro {
+      max-width: 620px;
+      font-size: 18px;
+      line-height: 1.75;
+      color: #d0ddda;
+      margin-bottom: 32px;
+    }
+
+    #bio-matura-event .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    #bio-matura-event .btn {
+      display: inline-block;
+      padding: 16px 27px;
+      border-radius: 9px;
+      background: var(--green);
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    #bio-matura-event .btn:hover {
+      transform: translateY(-3px);
+      background: white;
+    }
+
+    #bio-matura-event .btn-outline {
+      background: transparent;
+      color: white;
+      border: 1px solid #ffffff55;
+    }
+
+    #bio-matura-event .event-info {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-top: 60px;
+    }
+
+    #bio-matura-event .info-card {
+      padding: 22px;
+      border: 1px solid #ffffff25;
+      border-radius: 13px;
+      background: #ffffff09;
+    }
+
+    #bio-matura-event .info-card small {
+      display: block;
+      color: #b8ef73;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    #bio-matura-event .info-card strong {
+      font-size: 19px;
+      color: white;
+    }
+
+    #bio-matura-event .section {
+      max-width: 1150px;
+      margin: auto;
+      padding: 70px 7%;
+    }
+
+    #bio-matura-event .section-label {
+      color: #729b47;
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    #bio-matura-event h2 {
+      color: var(--navy);
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      margin: 14px 0 18px;
+    }
+
+    #bio-matura-event .description {
+      color: #66777a;
+      line-height: 1.8;
+      max-width: 690px;
+      font-size: 16px;
+    }
+
+    #bio-matura-event .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+      margin-top: 35px;
+    }
+
+    #bio-matura-event .benefit {
+      padding: 27px 23px;
+      background: white;
+      border: 1px solid #e8eee5;
+      border-radius: 14px;
+    }
+
+    #bio-matura-event .benefit-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: #eaf5dc;
+      color: #557d35;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    #bio-matura-event .benefit h3 {
+      font-size: 18px;
+      color: var(--navy);
+      margin: 0 0 10px;
+    }
+
+    #bio-matura-event .benefit p {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #718084;
+      margin: 0;
+    }
+
+    #bio-matura-event .signup {
+      background: #e9f0e2;
+      padding: 65px 7%;
+    }
+
+    #bio-matura-event .signup-inner {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    #bio-matura-event .signup-text h2 {
+      font-size: 42px;
+    }
+
+    #bio-matura-event .signup-text p {
+      line-height: 1.8;
+      color: #66777a;
+    }
+
+    #bio-matura-event .form-box {
+      background: white;
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 15px 50px #193b3010;
+    }
+
+    #bio-matura-event .form-box h3 {
+      font-size: 23px;
+      margin: 0 0 8px;
+      color: var(--navy);
+    }
+
+    #bio-matura-event .form-box > p {
+      color: #829093;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+
+    #bio-matura-event label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #3d5558;
+      margin-bottom: 7px;
+    }
+
+    #bio-matura-event input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #dce5df;
+      border-radius: 8px;
+      margin-bottom: 17px;
+      font: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    #bio-matura-event input:focus {
+      border-color: #80ae54;
+    }
+
+    #bio-matura-event .submit {
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      background: var(--navy);
+      color: white;
+      padding: 17px;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    #bio-matura-event .submit:hover {
+      background: #254b42;
+    }
+
+    #bio-matura-event .consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #879294;
+      margin: 0 0 17px;
+    }
+
+    #bio-matura-event .consent input {
+      width: auto;
+      margin: 2px 0 0;
+    }
+
+    #bio-matura-event .footer {
+      padding: 24px;
+      background: var(--navy);
+      color: #b7c9c4;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    @media(max-width: 700px) {
+      #bio-matura-event .hero {
+        padding: 55px 23px;
+      }
+
+      #bio-matura-event h1 {
+        letter-spacing: -1.8px;
+      }
+
+      #bio-matura-event .event-info,
+      #bio-matura-event .benefits,
+      #bio-matura-event .signup-inner {
+        grid-template-columns: 1fr;
+      }
+
+      #bio-matura-event .section {
+        padding: 55px 23px;
+      }
+
+      #bio-matura-event .signup {
+        padding: 50px 20px;
+      }
+
+      #bio-matura-event .signup-text h2 {
+        font-size: 34px;
+      }
+
+      #bio-matura-event .form-box {
+        padding: 24px 19px;
+      }
+
+      #bio-matura-event .buttons {
+        flex-direction: column;
+      }
+
+      #bio-matura-event .btn {
+        text-align: center;
+      }
+    }
+  </style>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="content">
+      <div class="tag">● WYDARZENIE MATURALNE 2027</div>
+
+      <h1>
+        Sprawdź swoją wiedzę.<br>
+        <span>Przetestuj się przed maturą.</span>
+      </h1>
+
+      <p class="intro">
+        Próbna Matura z Biologii w Gdańsku.
+        Poczuj atmosferę prawdziwego egzaminu,
+        sprawdź swoje przygotowanie i dowiedz się,
+        nad czym warto jeszcze popracować.
+      </p>
+<!--
+      <div class="buttons">
+        <a href="#bio-zapisy" class="btn">ZAPISZ SIĘ NA MATURĘ →</a>
+        <a href="#bio-szczegoly" class="btn btn-outline">POZNAJ WYDARZENIE</a>
+      </div>-->
+
+      <div class="event-info">
+        <div class="info-card">
+          <small>TERMIN</small>
+          <strong>Styczeń 2027</strong>
+        </div>
+
+        <div class="info-card">
+          <small>LOKALIZACJA</small>
+          <strong>Olivia Centre, Gdańsk</strong>
+        </div>
+
+        <div class="info-card">
+          <small>PRZEDMIOT</small>
+          <strong>Biologia – poziom rozszerzony</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+<!--
+  
+  <div class="section" id="bio-szczegoly">
+    <div class="section-label">DLACZEGO WARTO?</div>
+    <h2>To coś więcej niż kolejny arkusz.</h2>
+
+    <p class="description">
+      Prawdziwe warunki egzaminacyjne, pełne skupienie
+      i możliwość sprawdzenia swoich umiejętności przed
+      najważniejszym egzaminem. Przyjdź, napisz maturę próbną
+      i przekonaj się, na jakim etapie przygotowań jesteś.
+    </p>
+
+    <div class="benefits">
+      <div class="benefit">
+        <div class="benefit-icon">✎</div>
+        <h3>Arkusz maturalny</h3>
+        <p>Sprawdź się w zadaniach przygotowanych z myślą o wymaganiach matury rozszerzonej.</p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">◎</div>
+        <h3>Warunki egzaminacyjne</h3>
+        <p>Przećwicz pracę pod presją czasu i oswój się z atmosferą prawdziwego egzaminu.</p>
+      </div>
+
+      <div class="benefit">
+        <div class="benefit-icon">↗</div>
+        <h3>Sprawdź swój poziom</h3>
+        <p>Dowiedz się, co już umiesz, a które zagadnienia wymagają jeszcze powtórki.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="signup" id="bio-zapisy">
+    <div class="signup-inner">
+
+      <div class="signup-text">
+        <div class="section-label">RUSZAJĄ ZAPISY</div>
+        <h2>Twoja matura zaczyna się tutaj.</h2>
+        <p>
+          Nie zostawiaj sprawdzania swojej wiedzy na ostatnią chwilę.
+          Zgłoś swój udział w próbnej maturze z biologii
+          w Olivia Centre w Gdańsku.
+        </p> 
+        <p>
+          <strong>Styczeń 2027</strong><br>
+          Olivia Centre, Gdańsk
+        </p>
+      </div>
+
+      <div class="form-box">
+        <h3>Zarezerwuj swoje miejsce</h3>
+        <p>Wypełnij formularz zgłoszeniowy.</p>
+
+        <form action="#" method="post">
+          <label for="bio-name">Imię i nazwisko</label>
+          <input id="bio-name" name="name" type="text"
+            placeholder="Jan Kowalski" required>
+
+          <label for="bio-email">Adres e-mail</label>
+          <input id="bio-email" name="email" type="email"
+            placeholder="twoj@email.pl" required>
+
+          <label for="bio-phone">Numer telefonu</label>
+          <input id="bio-phone" name="phone" type="tel"
+            placeholder="+48 000 000 000" required>
+
+          <label class="consent">
+            <input type="checkbox" required>
+            <span>Wyrażam zgodę na kontakt w sprawie organizacji wydarzenia i zapoznanie się z polityką prywatności.</span>
+          </label>
+
+          <button type="submit" class="submit">
+            ZAPISUJĘ SIĘ NA MATURĘ →
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+-->
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
 <div class="zapisy">
     <p class="zapisykursmaturalnyzbiologii">ZAPISY NA MATURALNY KURS PRZYŚPIESZONY Z BIOLOGII I CHEMII JUŻ OTWARTE !<br>
@@ -86,36 +617,33 @@ oraz na <b>Instagram</b> po odrobinę motywacji :)<br>-->
          
 
 Za chwilę rozpoczynamy przyśpieszony, intensywny kurs z biologii i chemii, dlatego jeśli dopiero teraz podejmujesz decyzję o przygotowaniach 
-do matury, wciąż masz szansę do nas dołączyć!
-
-Odpowiednie przygotowanie do matury to proces, który wymaga systematyczności, zaangażowania i dobrze zaplanowanej pracy. Właśnie w tym pomagamy my!
-
+do matury, wciąż masz szansę do nas dołączyć. Odpowiednie przygotowanie do matury to proces, który wymaga systematyczności, zaangażowania i dobrze zaplanowanej pracy. Właśnie w tym pomagamy my!
+<br><br>
 Dołączając do naszych kursów, zyskujesz nie tylko uporządkowaną wiedzę, ale również wsparcie w rozwiązywaniu zadań maturalnych, praktyczne 
 wskazówki i motywację do regularnej nauki. Wierzymy w swoich Uczniów i pomagamy im rozwinąć skrzydła stosując techniki mentoringu. Wyznaczamy cel i wskazujemy plan realizacji, dzięki temu wiesz co i po co robisz.
 Pomożemy Ci skutecznie przygotować się do egzaminu i zwiększyć swoje szanse na osiągnięcie wymarzonego wyniku!
-
+<br><br>
 Co nas wyróżnia? Praktyczne podejście do nauczania! Jesteśmy praktykami, dlatego potrafimy przełożyć teorię na konkretne przykłady i zadania. 
 Pokazujemy, 
 jak rozumieć zagadnienia, łączyć fakty i wykorzystywać zdobytą wiedzę dostosowaną do wymagań CKE. Kochamy to co robimy co staje się zaraźliwe, 
-dlatego nauka staje 
-się bardzo szybko zrozumiała, a materiał łatwiejszy do zapamiętania i wykorzystania podczas matury.
-
+dlatego nauka staje prosta i przyjemna, a materiał łatwiejszy do zapamiętania i wykorzystania podczas matury.
+<br><br>
 Jeśli dopiero teraz podejmujesz decyzję o rozpoczęciu przygotowań, nie odkładaj jej już na później. Zapisz się na kurs jeszcze w grudniu! 
 To dobry moment, 
-aby zaplanować naukę i zapewnić sobie solidne wsparcie na ostatniej prostej przed maturą. Cenimy Twój czas i nie marnujemy go na dojazdy, 
-kiedy wiemy, ze czas przed maturą jest na wagę złota, a energia powinna wykorzystana być na naukę :) Spotykamy się wieczorową porą na MS Teamsach. Zajęcia są w niewielkch grupkach, dzięki temu
-zachowujemy klimat indywidualnych zajęć w przychylnej cenie w stosunku do jakości prowadzonych zajęć. Na zajęciach każdy ma czas zadawać pytania, wręcz jest to mile widziane! 
-Nasz kurs to nie tylko przygotowanie do najbliższych wyzwań, ale także solidna inwestycja w dalszą edukację. Uczniowie, którzy ukończyli kurs, mają mocniejsze podstawy, dzięki którym łatwiej odnajdują się na studiach.<br>
-O uczestnictwie w kursie decyduje kolejność zgłoszeń nie poziom Twojej wiedzy, od tego jesteśmy my. Nie ważne na jakim jesteś etapie, ważne dokad zmierzasz... Daj sobie szansę na lepszy wynik maturalny i dołącz do nas, skorzystaj z naszego doświadczenia i przekonaj się, że biologia i chemia mogą stać się znacznie bardziej zrozumiałe!<br><br>
+aby zaplanować naukę i zapewnić sobie solidne wsparcie na ostatniej prostej przed maturą. Cenimy Twój czas w intensywnej klasie maturalnej i nie marnujemy go na dojazdy. Spotykamy się wieczorową porą na MSTeamsach. Zajęcia są w niewielkch grupkach, dzięki temu
+zachowujemy indywidualny klimat zajęć w przychylnej cenie odpowiadającej jakości prowadzonych zajęć. Na zajęciach każdy ma czas zadawać pytania, wręcz jest to mile widziane! 
+<br>Nasz kurs to nie tylko przygotowanie do najbliższych wyzwań, ale także solidna inwestycja w dalszą edukację. Uczniowie, którzy ukończyli nasz kurs, mają wiedzę, dzięki której łatwiej odnajdują się na studiach.<br>
+<br>O uczestnictwie w kursie decyduje kolejność zgłoszeń nie poziom Twojej wiedzy, od tego jesteśmy my. Nie ważne na jakim jesteś etapie, ważne dokąd zmierzasz... Skorzystaj z naszego doświadczenia i przekonaj się, że biologia i chemia jest prosta tylko nikt dobrze Ci jej nie wytłumaczył!<br><br>
 W wolnym czasie zapraszamy również do naszej nowej grupy na Facebooku, gdzie wspólnie będziemy rozwiązywać kluczowe zadania maturalne z tzw. bazy procentowej. Znajdziesz nas także na Instagramie, gdzie czeka na Ciebie dodatkowa dawka motywacji i naukowych inspiracji! 😊
 <br>
 
 
-NIE CZEKAJ NA OSTATNI MOMENT – ZRÓB PIERWSZY KROK JUŻ TERAZ!
-<div class="koszt"
+NIE CZEKAJ NA OSTATNI MOMENT – DZIAŁAJ JUŻ TERAZ!
+<div class="koszt">
 📩 ZAPISY NA KURSY:<br>
-Mailowo: medlovscience@gmail.com<br>
-Telefonicznie: 533-284-540<br>
+
+mailowo: medlovscience@gmail.com<br>
+telefonicznie: 533-284-540<br>
 Koszt: 100zł/h<br> </div></div>
 <br>
 
@@ -144,7 +672,7 @@ Serdecznie Cię zapraszamy! Do zobaczenia na zajęciach! 💙
                         nabyłam swoje doświadczenie w laboratorium. Obecnie jestem pomysłodawcą i założycielem MEDSCIENCE - przestrzeni otwartej dla każdego chcącego się rozwijać.
                         Jestem również miłośnikiem dobrego humoru i sportu. W wolnym czasie trenuję wrotkarstwo oraz łyżwiarstwo szybkie i biorę udział w zawodach rangi Mistrzostw Polski, Pucharu Polski i Świata w tej dyscyplinie. MEDSCIENCE opiera swoją działalność na przekonaniu, że nauka i sport stanowią dwa komplementarne filary rozwoju człowieka. Nauka wspiera rozwój intelektualny i poznawczy, natomiast sport kształtuje systematyczność, wytrwałość oraz umiejętność pracy z własnymi ograniczeniami. Ich połączenie tworzy fundament świadomego, zrównoważonego i zdrowego stylu życia.
                         <br>
-                        <button id="myButton" onclick="toggleText()">Sprawdź moje szkolenia i certyfikaty</button>
+                        <button id="myButton" onclick="toggleText()">Rozwiń i sprawdź moje szkolenia i certyfikaty</button>
                         <p id="displayText"></b> 
                             <b>2024</b> Proteomics for Biomedical Research. CANVAS Project Workshop. Interdisciplinary 
                             Research Institute Grenoble, French Alternative Energies and Atomic Energy Commision (CEA) and
@@ -939,30 +1467,6 @@ Chcemy pokazać, że sukces nie ma jednej drogi – można go osiągać zarówno
     }
   }
 </style>
-
-<script>
-  const snowContainer = document.createElement("div");
-  document.body.appendChild(snowContainer);
-
-  function createSnowflake() {
-    const snowflake = document.createElement("div");
-    snowflake.className = "snowflake";
-    snowflake.innerHTML = "❄";
-
-    snowflake.style.left = Math.random() * 100 + "vw";
-    snowflake.style.fontSize = (Math.random() * 20 + 20) + "px";
-    snowflake.style.opacity = Math.random();
-    snowflake.style.animationDuration = (Math.random() * 5 + 5) + "s";
-
-    snowContainer.appendChild(snowflake);
-
-    setTimeout(() => {
-      snowflake.remove();
-    }, 10000);
-  }
-
-  setInterval(createSnowflake, 150);
-</script>
 
 </body>
 </html>
