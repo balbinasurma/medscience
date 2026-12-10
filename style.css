@@ -909,6 +909,21 @@ svg path {
 {
     background:black ;
 }
+
+
+
+.bootcamp h1 {
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1.04;
+    letter-spacing: -3px;
+    margin: 30px 0 22px;
+    color: black;
+}
+.AKTUALNOŚCI span {
+    color: #e71c70;
+}
+
+
 .bootcamp .imgBx
 {
     display: flex;
